@@ -1,0 +1,11 @@
+saas:
+  service:
+    name: SaaS核心服务
+    version: 1.0.0
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:saas_dev}?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:root123}
+    feature:
+    enable-cache: true
+    max-retry: 3
