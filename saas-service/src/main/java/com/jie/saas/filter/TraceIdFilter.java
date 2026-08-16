@@ -33,12 +33,7 @@ public class TraceIdFilter implements Filter {
         httpResponse.setHeader(CommonConstant.TRACE_ID_HEADER, traceId);
 
         try {
-            log.debug("[请求开始] method={}, uri={}, traceId={}",
-                    httpRequest.getMethod(), httpRequest.getRequestURI(), traceId);
             chain.doFilter(request, response);
-            log.debug("[请求结束] method={}, uri={}, traceId={}, status={}",
-                    httpRequest.getMethod(), httpRequest.getRequestURI(), traceId,
-                    httpResponse.getStatus());
         } finally {
             MDC.remove(CommonConstant.TRACE_ID);
         }

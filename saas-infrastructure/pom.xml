@@ -30,6 +30,19 @@
             <artifactId>spring-boot-starter</artifactId>
         </dependency>
 
+        <!-- AOP 支持 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-aop</artifactId>
+        </dependency>
+
+        <!-- Web 支持（Servlet API、RequestContextHolder） -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+            <scope>provided</scope>
+        </dependency>
+
         <!-- HTTP客户端（调用外部API） -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
