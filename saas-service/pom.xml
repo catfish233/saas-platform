@@ -21,25 +21,25 @@
         <!-- ==================== 内部模块依赖 ==================== -->
 
         <!-- 依赖 common 模块（基础实体、工具类、常量） -->
-<!--        <dependency>-->
-<!--            <groupId>com.jie.saas</groupId>-->
-<!--            <artifactId>saas-common</artifactId>-->
-<!--            <version>${project.version}</version>-->
-<!--        </dependency>-->
+        <dependency>
+            <groupId>com.jie.saas</groupId>
+            <artifactId>saas-common</artifactId>
+            <version>${project.version}</version>
+        </dependency>
 
-<!--        &lt;!&ndash; 依赖 api 模块（DTO、枚举、接口定义） &ndash;&gt;-->
-<!--        <dependency>-->
-<!--            <groupId>com.jie.saas</groupId>-->
-<!--            <artifactId>saas-api</artifactId>-->
-<!--            <version>${project.version}</version>-->
-<!--        </dependency>-->
+        <!-- 依赖 api 模块（DTO、枚举、接口定义） -->
+        <dependency>
+            <groupId>com.jie.saas</groupId>
+            <artifactId>saas-api</artifactId>
+            <version>${project.version}</version>
+        </dependency>
 
-<!--        &lt;!&ndash; 依赖 infrastructure 模块（第三方集成、基础设施） &ndash;&gt;-->
-<!--        <dependency>-->
-<!--            <groupId>com.jie.saas</groupId>-->
-<!--            <artifactId>saas-infrastructure</artifactId>-->
-<!--            <version>${project.version}</version>-->
-<!--        </dependency>-->
+        <!-- 依赖 infrastructure 模块（第三方集成、基础设施） -->
+        <dependency>
+            <groupId>com.jie.saas</groupId>
+            <artifactId>saas-infrastructure</artifactId>
+            <version>${project.version}</version>
+        </dependency>
 
         <!-- ==================== Spring Boot 核心依赖 ==================== -->
 
@@ -104,12 +104,6 @@
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>
             <scope>test</scope>
-        </dependency>
-        <dependency>
-            <groupId>com.jie.saas</groupId>
-            <artifactId>saas-api</artifactId>
-            <version>1.0.0-SNAPSHOT</version>
-            <scope>compile</scope>
         </dependency>
     </dependencies>
 
